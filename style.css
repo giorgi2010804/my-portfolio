@@ -61,13 +61,15 @@ nav a:hover {
     margin-bottom: 25px;
 }
 
-.btn {
-    background-color: #38bdf8;
-    color: #101827;
-    padding: 12px 25px;
+
+   .btn {
+    background-color: orange;
+    color: black;
+    padding: 15px 30px;
     text-decoration: none;
-    border-radius: 8px;
+    border-radius: 20px;
 }
+
 
 .btn:hover {
     background-color: white;
